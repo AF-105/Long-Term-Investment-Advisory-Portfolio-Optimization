@@ -1,0 +1,11 @@
+HOW TO RUN THE STREAMLIT APP
+============================
+1) pip install -r requirements.txt
+2) streamlit run psx_investment_advisor.py
+3) Open the URL it prints (usually http://localhost:8501)
+4) Fill the investor profile in the sidebar and click "Run AI Engine".
+
+Keep all three files together in this folder:
+  psx_investment_advisor.py   (the app)
+  optimizers.py               (Hill Climbing / Simulated Annealing / Genetic Algorithm)
+  PSX_RealData_2021_2026.xlsx (real computed knowledge base, 2021-2026)
